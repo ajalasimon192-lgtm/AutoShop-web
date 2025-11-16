@@ -1,0 +1,707 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url(images/stars.jpg);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #000000;
+    padding: 20px;
+    color: white;
+    position: relative;
+}
+
+nav .logo {
+    flex: 1;
+}
+
+nav .logo img {
+    border-radius: 20px;
+    float: left;
+}
+
+nav .logo span {
+    display: inline-block;
+    padding: 25px 0 0 15px;
+    font-size: 20px;
+}
+
+nav .options ul {
+    list-style-type: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    transition: all .5s ease;
+}
+
+nav .options ul:hover a {
+    opacity: 0.5;
+}
+
+nav .options ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    border-bottom: 2px groove transparent;
+    padding-bottom: 5px;
+    transition: border .5s ease-in-out;
+}
+
+nav .options ul li a:hover {
+    border-bottom: 2px groove white;
+    opacity: 1;
+}
+
+.option-mobile {
+    position: absolute;
+    top: 110px;
+    right: 0;
+    height: fit-content;
+    width: 150px;
+    background-color: rgb(24, 24, 24);
+}
+
+.option-mobile ul {
+    display: block;
+    z-index: 1;
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+.option-mobile ul li {
+    margin: 2px;
+    padding: 5px;
+    text-align: right;
+}
+
+.option-mobile ul li:hover {
+    background-color: grey;
+}
+
+.option-mobile ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.hidden {
+    display: none;
+}
+
+nav button.hidden {
+    padding: 10px;
+    background-color: black;
+    border: none;
+    font-weight: bold;
+    font-size: large;
+    color: white;
+    border-radius: 5px;
+    transition: all .5s linear;
+}
+
+nav button.hidden:hover {
+    box-shadow: 0px 0px 5px grey
+}
+
+.hero {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 30px;
+    background: linear-gradient(to right, black, black, lightgrey);
+}
+
+.hero div {
+    width: 45%;
+    font-size: 20px;
+}
+
+.hero div h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+    font-weight: bolder;
+}
+
+.hero img {
+    animation-name: hero;
+    animation-timing-function: ease-in-out;
+    animation-duration: 2s;
+    animation-direction: alternate;
+    animation-iteration-count: 1;
+}
+
+@keyframes hero {
+    from {
+        transform: translateX(20px);
+    }
+
+    to {
+        transform: translateX(0px);
+    }
+}
+
+section {
+    margin: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+article.car-container {
+    position: relative;
+    padding: none;
+    background-image: none;
+}
+
+article.car-container img {
+    height: 450px;
+    border-radius: 30px;
+}
+
+.desc1 {
+    background-color: rgba(255, 255, 255, 0.3);
+    width: 400px;
+    height: 450px;
+    color: white;
+    line-height: 25px;
+    text-align: right;
+    padding: 15px;
+    text-shadow: 0px 0px 4px black;
+    position: absolute;
+    top: 10px;
+    font-size: 20px;
+    right: 10px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 5px grey;
+    box-sizing: border-box;
+    backdrop-filter: blur(5px);
+    animation-name: desc;
+    animation-duration: 2s;
+    animation-timing-function: ease;
+}
+
+@keyframes desc {
+    from {
+        transform: translateX(500px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.desc1 button {
+    background-color: white;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    text-align: center;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-top: 20px;
+    font-size: 16px;
+    animation: btn 1s alternate infinite ease running;
+    cursor: pointer;
+}
+
+.desc1 button:hover {
+    animation-play-state: paused;
+}
+
+.desc1 button:active {
+    background-color: rgb(187, 186, 186);
+}
+
+@keyframes btn {
+    from {
+        box-shadow: none;
+    }
+
+    to {
+        box-shadow: 0px 0px 5px black;
+    }
+}
+
+.desc2 {
+    background-color: rgba(255, 255, 255, 0.3);
+    width: 400px;
+    height: 450px;
+    color: white;
+    line-height: 25px;
+    text-align: left;
+    padding: 15px;
+    font-size: 20px;
+    box-sizing: border-box;
+    text-shadow: 0px 0px 4px black;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 0px 5px grey;
+    backdrop-filter: blur(4px);
+    animation-name: desc;
+    animation-duration: 2s;
+    animation-timing-function: ease;
+}
+
+@keyframes desc {
+    from {
+        transform: translateX(500px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.desc2 button {
+    background-color: white;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    text-align: center;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 25px;
+    animation: btn 1s alternate infinite ease running;
+    cursor: pointer;
+}
+
+.desc2 button:hover {
+    animation-play-state: paused;
+}
+
+.desc2 button:active {
+    background-color: rgb(187, 186, 186);
+}
+
+#Services {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+#Services h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-weight: bolder;
+}
+
+#Services .gallery {
+    display: flex;
+    gap: 25px;
+}
+
+#Services .gallery div {
+    text-align: start;
+    border: 1px solid white;
+    border-radius: 10px;
+    float: left;
+    width: 300px;
+    height: 360px;
+    text-align: center;
+}
+
+#Services .gallery img {
+    border-radius: 10px;
+}
+
+#Services .gallery .car1 {
+    font-weight: bold;
+    animation-name: gallery;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-timeline: view();
+    animation-range: entry 0%;
+    transition: all .5s ease;
+}
+
+@keyframes gallery {
+    from {
+        opacity: 0.5;
+        transform: translateX(-200px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
+
+#Services .gallery .car2 {
+    font-weight: bold;
+    animation-name: gallery1;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-timeline: view();
+    animation-range: entry 0%;
+    transition: all .5s ease;
+}
+
+@keyframes gallery1 {
+    from {
+        opacity: 0.5;
+        transform: translateY(200px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+#Services .gallery .car3 {
+    font-weight: bold;
+    animation-name: gallery2;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-timeline: view();
+    animation-range: entry 0%;
+    transition: all .5s ease;
+    overflow: hidden;
+}
+
+@keyframes gallery2 {
+    from {
+        opacity: 0.5;
+        transform: translateX(200px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
+
+.car1:hover,
+.car2:hover,
+.car3:hover {
+    box-shadow: 0px 0px 3px white, 0px 0px 3px white;
+    transform: translateY(-20px);
+    cursor: pointer;
+}
+
+article {
+    background-image: url(images/brands.png);
+    background-size: cover;
+    background-size: cover;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.Brands h3 {
+    text-align: center;
+    font-weight: bold;
+    font-variant: small-caps;
+    font-size: 30px;
+    text-shadow: 2px 2px 5px grey;
+    margin-top: 5px;
+    color: white;
+}
+
+.Brands .brand {
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 10px;
+}
+
+.Brands .brand div {
+    width: 150px;
+    height: 150px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.Brands .brand div:hover {
+    opacity: 0.9;
+    cursor: pointer;
+}
+
+.brand img {
+    border-radius: 10px;
+}
+
+.order {
+    text-align: center;
+    display: flex;
+    padding: 20px;
+}
+
+.order h2 {
+    margin-top: 5px;
+    text-shadow: 2px 2px 5px grey;
+    color: white;
+}
+
+.order div {
+    padding: 10px;
+}
+
+.order div input {
+    width: 50%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: 14px;
+}
+
+.order div input:focus {
+    outline: none;
+}
+
+.order div button a {
+    text-decoration: none;
+    color: white;
+}
+
+.order div button {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    color: white;
+    font-weight: bold;
+    background-color: black;
+    cursor: pointer;
+}
+
+.order div button:hover {
+    background-color: rgb(101, 100, 100);
+}
+
+.order div button:active {
+    background-color: white;
+    color: black;
+}
+
+footer {
+    background-color: black;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    box-sizing: border-box;
+    padding: 30px;
+    column-gap: 20px;
+}
+
+footer div {
+    height: 200px;
+    color: white;
+    padding: 10px;
+}
+
+footer div h3 {
+    margin-top: 0;
+}
+
+footer .foot1 .foot {
+    background-color: white;
+    height: 50px;
+    width: 170px;
+    color: black;
+    border-radius: 10px 50px 50px 10px;
+}
+
+footer .foot img {
+    float: left;
+    border-radius: 10px;
+}
+
+footer .foot span {
+    display: inline-block;
+    padding-top: 18px;
+    padding-left: 3px;
+}
+
+footer div ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+footer div li a {
+    color: white;
+    text-decoration: none;
+    padding-bottom: 5px;
+    border: 1px solid transparent;
+    transition: border .5s ease;
+}
+
+footer div li a:hover {
+    border-bottom: 1px solid rgb(211, 209, 209);
+    color: rgb(211, 209, 209);
+}
+
+footer div li {
+    padding: 10px 0;
+}
+
+@media screen and (max-width: 578px) {
+    * {
+        box-sizing: border-box;
+    }
+
+    .cars,
+    nav,
+    .hero,
+    #Services,
+    .order,
+    .Brands {
+        width: 100%;
+    }
+
+    nav .options ul {
+        display: none;
+    }
+
+    nav .options button {
+        display: block;
+    }
+
+    .hero {
+        display: flex;
+        align-items: center;
+        height: 100px;
+    }
+
+    .hero div {
+        display: flex;
+        flex-direction: column;
+        font-size: 12px;
+    }
+
+    .hero div h1 {
+        font-size: 10px;
+        margin: 0px;
+    }
+
+    .hero img {
+        height: 100px;
+        width: 150px;
+    }
+
+    .cars {
+        height: 600px;
+    }
+
+    .car-container {
+        height: 300px;
+    }
+
+    .desc1,
+    .desc2 {
+        height: 280px;
+        width: 50%;
+    }
+
+    .desc1 p,
+    .desc1 h2 {
+        margin: 3px;
+        font-size: 13px;
+        /* font-size: 16px; */
+        line-height: normal;
+    }
+
+    .desc1 button {
+        padding: 7px;
+        font-weight: none;
+        font-size: 10px;
+        margin-top: 0;
+    }
+
+    .desc2 p,
+    .desc2 h2 {
+        margin: 2px;
+        /* font-size: 14px; */
+        line-height: 14.5px;
+        font-size: 13px;
+    }
+
+    .desc2 button {
+        padding: 7px;
+        font-weight: none;
+        font-size: 10px;
+        margin-top: 2px;
+    }
+
+    #Services {
+        margin-right: 0;
+    }
+
+    #Services div.gallery {
+        display: flex;
+        gap: 3px;
+        width: 100vw;
+        box-sizing: border-box;
+    }
+
+    #Services div.gallery p {
+        margin-top: 0px;
+        font-size: 14px;
+    }
+
+    #Services div.gallery .car1 img {
+        height: 200px;
+    }
+
+    #Services div.gallery .car2 img {
+        height: 200px;
+    }
+
+    #Services div.gallery .car3 img {
+        height: 200px;
+    }
+
+    .Brands .brand {
+        padding-left: 0px;
+    }
+
+    .Brands .brand div {
+        height: 50px;
+    }
+    
+    .order form input {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+
+    footer {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .foot1 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .foot {
+        padding: 0;
+    }
+
+    .foot img {
+        padding: 10px;
+    }
+
+    .foot span {
+        font-size: small;
+        padding-right: 18px;
+    }
+
+    .location {
+        margin-top: 20px;
+    }
+}
